@@ -1,0 +1,43 @@
+/* Simple LinkedIn Poster Lite – admin styles */
+
+#slpl-meta-box {
+	padding: 4px 0;
+}
+
+.slpl-field {
+	margin-bottom: 8px;
+}
+
+.slpl-field label {
+	display: block;
+	margin-bottom: 4px;
+}
+
+.slpl-notice {
+	margin: 0 0 10px;
+	padding: 8px 12px;
+	border-radius: 3px;
+	font-size: 13px;
+}
+
+.slpl-notice--success {
+	background: #edfaee;
+	border-left: 3px solid #2ecc71;
+	color: #1a6b1a;
+}
+
+.slpl-notice--warn {
+	background: #fef8ee;
+	border-left: 3px solid #f39c12;
+	color: #7a5100;
+}
+
+.slpl-notice--error {
+	background: #fdecea;
+	border-left: 3px solid #e74c3c;
+	color: #7a1a1a;
+}
+
+#slpl-char-count {
+	font-weight: 600;
+}
