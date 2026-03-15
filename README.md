@@ -1,11 +1,19 @@
 === Simple LinkedIn Poster Lite ===
+
 Contributors: sebmatthews
+
 Tags: linkedin, social media, social sharing, auto-post, linkedin share
+
 Requires at least: 6.0
+
 Tested up to: 6.7
+
 Stable tag: 1.0.0
+
 Requires PHP: 7.4
+
 License: GPLv2 or later
+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Push WordPress posts to your LinkedIn personal profile with a custom intro, featured image, and link.
